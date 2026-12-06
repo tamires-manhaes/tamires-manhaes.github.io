@@ -38,6 +38,12 @@ export default function RootLayout({
       <body
         className={`${fraunces.variable} ${inter.variable} ${jetbrainsMono.variable} antialiased`}
       >
+        {/* Widget do assistente (repo externo: portfolio-ai-assistant) — spec §4 */}
+        <script
+          defer
+          data-assistant-url={process.env.NEXT_PUBLIC_ASSISTANT_URL}
+          src={`${process.env.NEXT_PUBLIC_ASSISTANT_URL}/widget.js`}
+        />
         <Providers>{children}</Providers>
       </body>
     </html>
