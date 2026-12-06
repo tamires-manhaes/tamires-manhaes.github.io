@@ -1,6 +1,6 @@
 {
   "skip": "Skip to content",
-  "role": "Software Engineer",
+  "role": "Software Engineer · Consulting & Freelance",
   "focus": "full stack, frontend-first, AI",
   "brand": "tamires.dev",
   "cv": {
@@ -19,13 +19,13 @@
     "badge": "Software Engineer",
     "focus": "full stack, frontend-first, AI",
     "h1": "I build products,<br><em>and the standards</em><br>that keep teams in tune.",
-    "lede": "Software engineer with 5+ years shipping web products in fintech, healthcare and SaaS. I work across the stack in TypeScript, React and Node, lead architecture and CI/CD for product teams, and integrate LLMs into real interfaces. Frontend is my specialty, not my ceiling.",
+    "lede": "Software engineer with 5+ years shipping web products in fintech, healthcare and SaaS. I work across the stack in TypeScript, React and Node, lead architecture and CI/CD for product teams, and integrate LLMs into real interfaces. Frontend is my specialty, not my ceiling. I also take on consulting and freelance work: frontend architecture, design systems, performance, and end-to-end full-stack development.",
     "ctaWork": "See my work",
     "ctaTalk": "Get in touch",
     "terminal": {
       "prompt": "whoami",
       "role": "software engineer",
-      "focus": "frontend, full stack, AI",
+      "focus": "frontend, full stack, AI · consulting & freelance",
       "stack": "TypeScript, React, Next.js, Node, Fastify, PostgreSQL",
       "based": "Salvador, BR (UTC−3), remote",
       "now": "building the next portfolio"
@@ -281,7 +281,7 @@
   "contact": {
     "kicker": "06 — Contact",
     "title": "Building something? <em>Let’s talk.</em>",
-    "body": "Roles, collaborations or a good question. I reply within a few days.",
+    "body": "Consulting or freelance for your project, roles, collaborations or a good question. I reply within a few days.",
     "email": "tamiresmanhaes4@gmail.com",
     "copy": "Copy",
     "copied": "Email copied",
@@ -292,6 +292,7 @@
       "email": "Email",
       "topic": "About",
       "topicOptions": [
+        { "value": "consulting", "label": "Consulting or freelance" },
         { "value": "role", "label": "A role on your team" },
         { "value": "project", "label": "A project or collaboration" },
         { "value": "hi", "label": "Just saying hi" }

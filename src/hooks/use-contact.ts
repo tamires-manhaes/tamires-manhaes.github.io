@@ -20,7 +20,7 @@ export function useContact(
   const [formData, setFormData] = useState<ContactForm>({
     name: '',
     email: '',
-    topic: 'role',
+    topic: 'consulting',
     message: '',
   });
 

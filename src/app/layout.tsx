@@ -8,12 +8,13 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Tamires Manhães — Software Engineer',
+  title: 'Tamires Manhães — Software Engineer · Consulting & Freelance',
   description:
-    'Full stack, frontend-first software engineer. TypeScript, React, Node and AI.',
+    'Software engineer taking on consulting and freelance work. Full stack, frontend-first. TypeScript, React, Node and AI.',
   openGraph: {
-    title: 'Tamires Manhães — Software Engineer',
-    description: 'Full stack, frontend-first software engineer.',
+    title: 'Tamires Manhães — Software Engineer · Consulting & Freelance',
+    description:
+      'Full stack, frontend-first software engineer. Consulting and freelance work.',
     type: 'website',
     url: 'https://tamires.dev',
   },

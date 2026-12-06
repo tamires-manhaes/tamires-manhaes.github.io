@@ -1,6 +1,6 @@
 {
   "skip": "Pular para o conteúdo",
-  "role": "Engenheira de Software",
+  "role": "Engenheira de Software · Consultoria & Freelance",
   "focus": "full stack, frontend primeiro, IA",
   "brand": "tamires.dev",
   "cv": {
@@ -19,13 +19,13 @@
     "badge": "Engenheira de Software",
     "focus": "full stack, frontend primeiro, IA",
     "h1": "Construo produtos,<br><em>e os padrões</em><br>que mantêm times afinados.",
-    "lede": "Engenheira de software com mais de 5 anos entregando produtos web em fintech, saúde e SaaS. Trabalho na stack inteira com TypeScript, React e Node, lidero arquitetura e CI/CD para times de produto e integro LLMs em interfaces reais. Frontend é minha especialidade, não meu teto.",
+    "lede": "Engenheira de software com mais de 5 anos entregando produtos web em fintech, saúde e SaaS. Trabalho na stack inteira com TypeScript, React e Node, lidero arquitetura e CI/CD para times de produto e integro LLMs em interfaces reais. Frontend é minha especialidade, não meu teto. Também atuo com consultoria e projetos freelancer: arquitetura de frontend, design systems, performance e desenvolvimento full stack ponta a ponta.",
     "ctaWork": "Ver meus trabalhos",
     "ctaTalk": "Fale comigo",
     "terminal": {
       "prompt": "whoami",
       "role": "engenheira de software",
-      "focus": "frontend, full stack, IA",
+      "focus": "frontend, full stack, IA · consultoria & freelancer",
       "stack": "TypeScript, React, Next.js, Node, Fastify, PostgreSQL",
       "based": "Salvador, BR (UTC−3), remoto",
       "now": "construindo o próximo portfólio"
@@ -281,7 +281,7 @@
   "contact": {
     "kicker": "06 — Contato",
     "title": "Construindo algo? <em>Vamos conversar.</em>",
-    "body": "Vagas, colaborações ou uma boa pergunta. Respondo em poucos dias.",
+    "body": "Consultoria ou freelance no seu projeto, vagas, colaborações ou uma boa pergunta. Respondo em poucos dias.",
     "email": "tamiresmanhaes4@gmail.com",
     "copy": "Copiar",
     "copied": "E-mail copiado",
@@ -292,6 +292,7 @@
       "email": "E-mail",
       "topic": "Assunto",
       "topicOptions": [
+        { "value": "consulting", "label": "Consultoria ou freelance" },
         { "value": "role", "label": "Uma vaga no seu time" },
         { "value": "project", "label": "Um projeto ou colaboração" },
         { "value": "hi", "label": "Só passando para dizer oi" }
