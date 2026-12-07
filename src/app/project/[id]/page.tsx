@@ -42,7 +42,7 @@ export async function generateMetadata(props: {
     openGraph: {
       title,
       description,
-      url: `https://tamires.dev/project/${id}`,
+      url: `https://www.tamires.dev/project/${id}`,
       images: [{ url: image, alt: title }],
     },
   };

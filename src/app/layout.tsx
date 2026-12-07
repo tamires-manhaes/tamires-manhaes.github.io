@@ -8,7 +8,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://tamires.dev'),
+  metadataBase: new URL('https://www.tamires.dev'),
   title: {
     default: 'Tamires Manhães — Software Engineer · Consulting & Freelance',
     template: '%s — Tamires Manhães',
@@ -18,8 +18,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
     languages: {
-      en: 'https://tamires.dev/',
-      'pt-BR': 'https://tamires.dev/pt',
+      en: 'https://www.tamires.dev/',
+      'pt-BR': 'https://www.tamires.dev/pt',
     },
   },
   robots: {
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     description:
       'Full stack, frontend-first software engineer. TypeScript, React, Node and AI. Consulting and freelance work.',
     type: 'profile',
-    url: 'https://tamires.dev/',
+    url: 'https://www.tamires.dev/',
     siteName: 'Tamires Manhães',
     locale: 'en_US',
     alternateLocale: ['pt_BR'],

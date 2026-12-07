@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: 'Tamires Manhães — Blog',
     description:
       'Articles about frontend development, UI/UX design and the latest web technologies.',
-    url: 'https://tamires.dev/blog',
+    url: 'https://www.tamires.dev/blog',
   },
 };
 

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: 'Tamires Manhães — AdoPets Monorepo Case',
     description:
       'Case study: AdoPets adoption platform. Full stack monorepo with design system, Node backend and frontend-first architecture.',
-    url: 'https://tamires.dev/work/adopets',
+    url: 'https://www.tamires.dev/work/adopets',
     type: 'article',
   },
 };

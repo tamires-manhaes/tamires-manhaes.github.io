@@ -21,7 +21,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: '*', allow: '/' },
       { userAgent: AI_BOTS, allow: '/' },
     ],
-    sitemap: 'https://tamires.dev/sitemap.xml',
-    host: 'https://tamires.dev',
+    sitemap: 'https://www.tamires.dev/sitemap.xml',
+    host: 'https://www.tamires.dev',
   };
 }

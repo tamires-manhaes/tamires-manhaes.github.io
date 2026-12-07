@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: 'Tamires Manhães — Projects',
     description:
       'Web applications, design systems and interactive experiences built with TypeScript, React and Node.',
-    url: 'https://tamires.dev/projects',
+    url: 'https://www.tamires.dev/projects',
   },
 };
 

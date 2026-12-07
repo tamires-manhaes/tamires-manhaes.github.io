@@ -2,8 +2,8 @@
 
 > Full stack, frontend-first software engineer (Salvador, Brazil · UTC−3 · remote). 5+ years shipping web products in fintech, healthcare and SaaS. Available for consulting and freelance work: frontend architecture, design systems, performance, and end-to-end full-stack development.
 
-Primary site: https://tamires.dev
-Portuguese version: https://tamires.dev/pt
+Primary site: https://www.tamires.dev
+Portuguese version: https://www.tamires.dev/pt
 
 ## Skills & Stack
 
@@ -15,15 +15,15 @@ Portuguese version: https://tamires.dev/pt
 
 ## Pages
 
-- [Home / About](https://tamires.dev/): profile, work experience, tech stack, contact
-- [Projects](https://tamires.dev/projects): project showcase
-- [AdoPets case study](https://tamires.dev/work/adopets): full stack monorepo case (design system + Node backend + frontend)
-- [Blog](https://tamires.dev/blog): articles about frontend development, UI/UX and web technologies
+- [Home / About](https://www.tamires.dev/): profile, work experience, tech stack, contact
+- [Projects](https://www.tamires.dev/projects): project showcase
+- [AdoPets case study](https://www.tamires.dev/work/adopets): full stack monorepo case (design system + Node backend + frontend)
+- [Blog](https://www.tamires.dev/blog): articles about frontend development, UI/UX and web technologies
 
 ## CV
 
-- [CV in English (PDF)](https://tamires.dev/Tamires_Manhaes_CV_2026_en.pdf)
-- [CV in Portuguese (PDF)](https://tamires.dev/Tamires_Manhaes_CV_2026_pt.pdf)
+- [CV in English (PDF)](https://www.tamires.dev/Tamires_Manhaes_CV_2026_en.pdf)
+- [CV in Portuguese (PDF)](https://www.tamires.dev/Tamires_Manhaes_CV_2026_pt.pdf)
 
 ## Profiles
 
@@ -35,8 +35,8 @@ Portuguese version: https://tamires.dev/pt
 ## Contact
 
 Email: tamiresmanhaes4@gmail.com
-Site form: https://tamires.dev/#contact
+Site form: https://www.tamires.dev/#contact
 
 ## Structured data
 
-- JSON-LD Person/ProfilePage and sitemap: https://tamires.dev/sitemap.xml
+- JSON-LD Person/ProfilePage and sitemap: https://www.tamires.dev/sitemap.xml

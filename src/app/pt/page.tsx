@@ -19,15 +19,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/pt',
     languages: {
-      en: 'https://tamires.dev/',
-      'pt-BR': 'https://tamires.dev/pt',
+      en: 'https://www.tamires.dev/',
+      'pt-BR': 'https://www.tamires.dev/pt',
     },
   },
   openGraph: {
     title: 'Tamires Manhães — Engenheira de Software · Consultoria & Freelance',
     description:
       'Engenheira de software full stack, foco em frontend. TypeScript, React, Node e AI. Consultoria e freelance.',
-    url: 'https://tamires.dev/pt',
+    url: 'https://www.tamires.dev/pt',
     locale: 'pt_BR',
   },
   twitter: {

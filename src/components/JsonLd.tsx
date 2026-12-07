@@ -1,6 +1,6 @@
 import { Locale } from '@/lib/i18n/config';
 
-const BASE = 'https://tamires.dev';
+const BASE = 'https://www.tamires.dev';
 const SAME_AS = [
   'https://github.com/tamires-manhaes',
   'https://www.linkedin.com/in/tamires-manhaes/',
