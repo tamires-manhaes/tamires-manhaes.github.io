@@ -1,0 +1,42 @@
+# Tamires Manhães — Software Engineer
+
+> Full stack, frontend-first software engineer (Salvador, Brazil · UTC−3 · remote). 5+ years shipping web products in fintech, healthcare and SaaS. Available for consulting and freelance work: frontend architecture, design systems, performance, and end-to-end full-stack development.
+
+Primary site: https://tamires.dev
+Portuguese version: https://tamires.dev/pt
+
+## Skills & Stack
+
+- Languages: TypeScript, JavaScript, Python (learning), SQL
+- Frontend: React, Next.js (App Router), Tailwind CSS, design systems, accessibility (WCAG)
+- Backend: Node.js, Fastify, PostgreSQL, Supabase, CI/CD
+- AI: LLM integration into real product interfaces
+- Practices: frontend architecture, technical leadership, performance, testing
+
+## Pages
+
+- [Home / About](https://tamires.dev/): profile, work experience, tech stack, contact
+- [Projects](https://tamires.dev/projects): project showcase
+- [AdoPets case study](https://tamires.dev/work/adopets): full stack monorepo case (design system + Node backend + frontend)
+- [Blog](https://tamires.dev/blog): articles about frontend development, UI/UX and web technologies
+
+## CV
+
+- [CV in English (PDF)](https://tamires.dev/Tamires_Manhaes_CV_2026_en.pdf)
+- [CV in Portuguese (PDF)](https://tamires.dev/Tamires_Manhaes_CV_2026_pt.pdf)
+
+## Profiles
+
+- GitHub: https://github.com/tamires-manhaes
+- LinkedIn: https://www.linkedin.com/in/tamires-manhaes/
+- Dev.to: https://dev.to/tamires_dev
+- TikTok: https://www.tiktok.com/@tamires.dev
+
+## Contact
+
+Email: tamiresmanhaes4@gmail.com
+Site form: https://tamires.dev/#contact
+
+## Structured data
+
+- JSON-LD Person/ProfilePage and sitemap: https://tamires.dev/sitemap.xml

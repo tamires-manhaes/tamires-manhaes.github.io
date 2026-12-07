@@ -8,15 +8,46 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Tamires Manhães — Software Engineer · Consulting & Freelance',
+  metadataBase: new URL('https://tamires.dev'),
+  title: {
+    default: 'Tamires Manhães — Software Engineer · Consulting & Freelance',
+    template: '%s — Tamires Manhães',
+  },
   description:
     'Software engineer taking on consulting and freelance work. Full stack, frontend-first. TypeScript, React, Node and AI.',
+  alternates: {
+    canonical: '/',
+    languages: {
+      en: 'https://tamires.dev/',
+      'pt-BR': 'https://tamires.dev/pt',
+    },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
   openGraph: {
     title: 'Tamires Manhães — Software Engineer · Consulting & Freelance',
     description:
-      'Full stack, frontend-first software engineer. Consulting and freelance work.',
-    type: 'website',
-    url: 'https://tamires.dev',
+      'Full stack, frontend-first software engineer. TypeScript, React, Node and AI. Consulting and freelance work.',
+    type: 'profile',
+    url: 'https://tamires.dev/',
+    siteName: 'Tamires Manhães',
+    locale: 'en_US',
+    alternateLocale: ['pt_BR'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Tamires Manhães — Software Engineer',
+    description:
+      'Full stack, frontend-first software engineer. TypeScript, React, Node and AI.',
   },
   icons: {
     icon: [

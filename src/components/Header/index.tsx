@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { Sun, Moon, Menu } from 'lucide-react';
 import { useI18n } from '@/components/providers/i18n-provider';
 import { useTheme } from '@/components/providers/theme-provider';
@@ -18,7 +19,9 @@ const spectrum = [
 ];
 
 export default function Header() {
-  const { t, locale, setLocale } = useI18n();
+  const { t, locale } = useI18n();
+  const pathname = usePathname();
+  const onPt = pathname.startsWith('/pt');
   const { theme, toggle } = useTheme();
   const [menuOpen, setMenuOpen] = useState(false);
   const active = useActiveSection();
@@ -55,7 +58,6 @@ export default function Header() {
         <Link
           href="/"
           className="flex items-baseline whitespace-nowrap font-serif text-2xl font-medium tracking-tight"
-          aria-label={`${t.brand}, home`}
         >
           tamires
           <span className="font-mono text-sm text-gold">.dev</span>
@@ -104,11 +106,16 @@ export default function Header() {
             </a>
           </nav>
 
-          <button
-            type="button"
+          <Link
+            href={onPt ? '/' : '/pt'}
             className="icon-btn lang font-mono text-sm text-soft"
-            onClick={() => setLocale(locale === 'en' ? 'pt' : 'en')}
-            aria-label={locale === 'en' ? t.lang.toPT : t.lang.toEN}
+            onClick={() => setMenuOpen(false)}
+            aria-label={
+              locale === 'en'
+                ? `EN / PT — ${t.lang.toPT}`
+                : `EN / PT — ${t.lang.toEN}`
+            }
+            title={locale === 'en' ? t.lang.toPT : t.lang.toEN}
           >
             {locale === 'en' ? (
               <>
@@ -119,7 +126,7 @@ export default function Header() {
                 EN&nbsp;/&nbsp;<b>PT</b>
               </>
             )}
-          </button>
+          </Link>
 
           <button
             type="button"
