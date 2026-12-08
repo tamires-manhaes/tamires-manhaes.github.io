@@ -1,13 +1,13 @@
 # Acorda o repo do assistant para reindexar (repository_dispatch).
-# Secret: GH_ASSISTANT_DISPATCH_PAT — fine-grained, Contents: Read and write
-# APENAS em tamires-manhaes/portfolio-ai-assistant.
+# Usa o GITHUB_TOKEN default do repo (permite: contents write já configurado).
 name: notify-assistant
 
 on:
   push:
     branches: [master]
 
-permissions: {}
+permissions:
+  contents: write
 
 jobs:
   dispatch:
@@ -15,13 +15,7 @@ jobs:
     steps:
       - name: repository_dispatch → portfolio-ai-assistant
         env:
-          PAT: ${{ secrets.GH_ASSISTANT_DISPATCH_PAT }}
+          GH_TOKEN: ${{ github.token }}
           REPO: tamires-manhaes/portfolio-ai-assistant
           SITE_REF: ${{ github.ref_name }}
-        run: |
-          [ -n "$PAT" ] || { echo "::error:: Secret GH_ASSISTANT_DISPATCH_PAT ausente"; exit 1; }
-          curl -sf -X POST \
-            -H "Authorization: Bearer $PAT" \
-            -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/$REPO/dispatches" \
-            -d "{\"event_type\":\"portfolio-updated\",\"client_payload\":{\"portfolio_repo\":\"tamires-manhaes/tamires-manhaes.github.io\",\"portfolio_ref\":\"$SITE_REF\"}}"
+        run: gh api "repos/$REPO/dispatches" -f event_type=portfolio-updated -f "client_payload[portfolio_repo]=tamires-manhaes/tamires-manhaes.github.io" -f "client_payload[portfolio_ref]=$SITE_REF"
