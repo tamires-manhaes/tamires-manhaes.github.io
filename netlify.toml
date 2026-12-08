@@ -2,9 +2,8 @@
   command = "npm run build"
   publish = ".next"
 
-# Assistant widget (portfolio-ai-assistant) — spec §4 Integração.
-# Report-Only: audita violações sem quebrar o site; promover p/ enforcing depois.
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self' 'unsafe-inline' https://assistant.tamires.dev; connect-src 'self' https://assistant.tamires.dev; style-src 'self' 'unsafe-inline'; img-src 'self' data:; report-uri /csp-report"
+[build.environment]
+  # These NEXT_PUBLIC_ values are intentionally inlined into the client bundle
+  # (EmailJS public key/service/template IDs and the Supabase public URL/anon key),
+  # so exclude them from Netlify's secrets scanning.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_EMAILJS_PUBLIC_ID,NEXT_PUBLIC_EMAILJS_SERVICE_KEY,NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY"

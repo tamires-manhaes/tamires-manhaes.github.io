@@ -12,19 +12,17 @@ type I18nContextType = {
 
 const I18nContext = createContext<I18nContextType | null>(null);
 
-export function I18nProvider({ children }: { children: React.ReactNode }) {
-  const [locale, setLocale] = useState<Locale>(defaultLocale);
-
-  useEffect(() => {
-    const saved = localStorage.getItem('td-lang') as Locale | null;
-    if (saved === 'en' || saved === 'pt') {
-      setLocale(saved);
-    }
-  }, []);
+export function I18nProvider({
+  children,
+  initialLocale = defaultLocale,
+}: {
+  children: React.ReactNode;
+  initialLocale?: Locale;
+}) {
+  const [locale, setLocale] = useState<Locale>(initialLocale);
 
   useEffect(() => {
     document.documentElement.lang = locale === 'pt' ? 'pt-BR' : 'en';
-    localStorage.setItem('td-lang', locale);
   }, [locale]);
 
   return (
