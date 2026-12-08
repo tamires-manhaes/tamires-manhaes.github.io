@@ -1,0 +1,27 @@
+# Acorda o repo do assistant para reindexar (repository_dispatch).
+# Secret: GH_ASSISTANT_DISPATCH_PAT — fine-grained, Contents: Read and write
+# APENAS em tamires-manhaes/portfolio-ai-assistant.
+name: notify-assistant
+
+on:
+  push:
+    branches: [master]
+
+permissions: {}
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: repository_dispatch → portfolio-ai-assistant
+        env:
+          PAT: ${{ secrets.GH_ASSISTANT_DISPATCH_PAT }}
+          REPO: tamires-manhaes/portfolio-ai-assistant
+          SITE_REF: ${{ github.ref_name }}
+        run: |
+          [ -n "$PAT" ] || { echo "::error:: Secret GH_ASSISTANT_DISPATCH_PAT ausente"; exit 1; }
+          curl -sf -X POST \
+            -H "Authorization: Bearer $PAT" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$REPO/dispatches" \
+            -d "{\"event_type\":\"portfolio-updated\",\"client_payload\":{\"portfolio_repo\":\"tamires-manhaes/tamires-manhaes.github.io\",\"portfolio_ref\":\"$SITE_REF\"}}"
