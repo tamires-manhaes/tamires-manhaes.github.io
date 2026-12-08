@@ -19,7 +19,7 @@ const nextConfig: NextConfig = {
       "script-src 'self' 'unsafe-inline'" + (ASSISTANT_URL ? ` ${ASSISTANT_URL}` : ''),
       "connect-src 'self'" + (ASSISTANT_URL ? ` ${ASSISTANT_URL}` : ''),
       "style-src 'self' 'unsafe-inline'",
-      'img-src 'self' data:',
+      "img-src 'self' data:",
     ].join('; ');
     return [
       {
