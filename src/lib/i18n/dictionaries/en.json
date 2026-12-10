@@ -9,10 +9,9 @@
   },
   "nav": {
     "work": "Work",
-    "stack": "Stack",
+    "lab": "Lab",
     "exp": "Experience",
-    "about": "About",
-    "contact": "Contact"
+    "about": "About"
   },
   "hero": {
     "name": "Tamires Manhães",
@@ -112,8 +111,88 @@
       }
     ]
   },
+  "lab": {
+    "kicker": "02 — Lab",
+    "title": "Lab — Senior engineering & AI architecture, on demand.",
+    "subtitle": "Focused technical execution for startups and product teams that need to ship fast without accumulating architectural debt. Led directly by me at tamires.dev — no agency bloat, no junior handoffs.",
+    "consulting": "Consulting or freelance",
+    "packages": [
+      {
+        "code": "01",
+        "title": "End-to-End Product & SaaS MVP",
+        "for": "Founders and teams launching a new product or critical module.",
+        "forLabel": "For",
+        "deliverablesLabel": "Deliverables",
+        "deliverables": "Full-stack architecture, multi-tenant data modeling, auth & RBAC, API, responsive UI, CI/CD and production deploy.",
+        "timeline": "3–6 weeks · Fixed scope",
+        "tags": ["Next.js", "React 19", "TypeScript", "Node / Fastify", "PostgreSQL", "Docker"]
+      },
+      {
+        "code": "02",
+        "title": "Applied AI & LLM Systems",
+        "for": "Products adding reliable AI features beyond basic chat wrappers.",
+        "forLabel": "For",
+        "deliverablesLabel": "Deliverables",
+        "deliverables": "Streaming LLM interfaces (SSE), multi-agent workflows, structured outputs, tool calling / MCP integrations, latency & cost guardrails.",
+        "timeline": "2–5 weeks · Sprint or fixed scope",
+        "tags": ["LLM / OpenAI", "SSE Streaming", "Multi-Agent", "TypeScript", "Python"]
+      },
+      {
+        "code": "03",
+        "title": "Design Systems & Frontend Architecture",
+        "for": "Growing teams dealing with UI inconsistency, slow builds, or fragile frontend codebases.",
+        "forLabel": "For",
+        "deliverablesLabel": "Deliverables",
+        "deliverables": "Accessible component libraries, design tokens, Storybook documentation, visual regression setup, state management and performance audit.",
+        "timeline": "2–4 weeks · Fixed scope + team handoff",
+        "tags": ["React", "Radix UI", "Tailwind v4", "Storybook", "Chromatic", "Turborepo"]
+      },
+      {
+        "code": "04",
+        "title": "Architecture Review & Technical Advisory",
+        "for": "CTOs, tech leads and founders needing an external senior eye before scaling.",
+        "forLabel": "For",
+        "deliverablesLabel": "Deliverables",
+        "deliverables": "Codebase & architecture audit, RBAC/security review, bottleneck diagnosis, PR reviews and an actionable technical roadmap.",
+        "timeline": "Diagnostic session or monthly retainer",
+        "tags": ["Architecture", "Performance", "RBAC", "CI/CD", "Code Review"]
+      }
+    ],
+    "how": {
+      "title": "How it works",
+      "steps": [
+        {
+          "code": "01 / Scope",
+          "desc": "30-min diagnostic call to align goals, constraints and definition of done."
+        },
+        {
+          "code": "02 / Build",
+          "desc": "Async-first execution in weekly milestones with working demos and clean PRs."
+        },
+        {
+          "code": "03 / Handoff",
+          "desc": "Tested code, technical docs/ADRs and smooth transition to your internal team."
+        }
+      ],
+      "status": {
+        "prompt": "status",
+        "endpoint": "https://tamires.dev/#lab",
+        "availability": "Open for upcoming projects (1–2 active slots)",
+        "engagement": "Fixed-scope milestones or monthly advisory",
+        "timezone": "UTC−3 (Salvador, BR) · Async-friendly for US & EU",
+        "languages": "English (Fluent) · Portuguese (Native)"
+      }
+    },
+    "cta": {
+      "start": "Start a project",
+      "proof": "See proof of work ↑",
+      "copyLink": "Copy link",
+      "copied": "Link copied",
+      "copyEmail": "Copy email"
+    }
+  },
   "stack": {
-    "kicker": "02 — Stack",
+    "kicker": "Stack",
     "title": "What I work with",
     "note": "Pick a tool to see which projects use it.",
     "filter": {
@@ -254,7 +333,7 @@
   "about": {
     "kicker": "05 — About",
     "title": "Engineering, aesthetics <em>and the ring.</em>",
-    "body": "I like solving the hard thing simply, and understanding the why before the what. Off the keyboard I train muay thai, swim and run, and I’m learning mechatronics and robotics in public. Same discipline, different surface.",
+    "body": "I like solving the hard thing simply — at work and outside it: muay thai, robotics in public.",
     "pillars": [
       {
         "i": "i",
@@ -279,7 +358,7 @@
     ]
   },
   "contact": {
-    "kicker": "06 — Contact",
+    "kicker": "Contact",
     "title": "Building something? <em>Let’s talk.</em>",
     "body": "Consulting or freelance for your project, roles, collaborations or a good question. I reply within a few days.",
     "email": "tamiresmanhaes4@gmail.com",

@@ -36,10 +36,9 @@ export default function Header() {
 
   const navLinks = [
     { href: '#work', label: t.nav.work },
-    { href: '#stack', label: t.nav.stack },
+    { href: '#lab', label: t.nav.lab },
     { href: '#experience', label: t.nav.exp },
     { href: '#about', label: t.nav.about },
-    { href: '#contact', label: t.nav.contact },
   ];
 
   const cvUrl =

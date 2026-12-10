@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import emailjs from 'emailjs-com';
 import { envs } from '@/configs/envs';
 import { formatDate } from '@/utils/formatDate';
@@ -23,6 +23,18 @@ export function useContact(
     topic: 'consulting',
     message: '',
   });
+
+  // Listens for topic preselect requests (e.g. CTA buttons elsewhere on the
+  // page dispatching `new CustomEvent('tamires:contact-topic', { detail: 'consulting' })`).
+  useEffect(() => {
+    const onPreselect = (e: Event) => {
+      const topic = (e as CustomEvent<string>).detail;
+      setFormData((prev) => ({ ...prev, topic }));
+    };
+    window.addEventListener('tamires:contact-topic', onPreselect);
+    return () =>
+      window.removeEventListener('tamires:contact-topic', onPreselect);
+  }, []);
 
   const handleChange = (
     e: React.ChangeEvent<

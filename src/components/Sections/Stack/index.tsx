@@ -14,7 +14,7 @@ export default function Stack() {
   const count = filtered.length;
 
   return (
-    <section id="stack" className="py-24">
+    <div id="stack" className="mt-20 border-t border-dashed border-gold pt-16">
       <div className="wrap px-7">
         <p className="kicker">{t.stack.kicker}</p>
         <div className="section-head">
@@ -95,6 +95,6 @@ export default function Stack() {
           </p>
         )}
       </div>
-    </section>
+    </div>
   );
 }

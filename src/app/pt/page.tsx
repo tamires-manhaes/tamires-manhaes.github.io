@@ -3,11 +3,10 @@ import Layout from '@/components/Layout';
 import { PersonJsonLd } from '@/components/JsonLd';
 import Hero from '@/components/Sections/Hero';
 import Work from '@/components/Sections/Work';
-import Stack from '@/components/Sections/Stack';
+import Lab from '@/components/Sections/Lab';
 import Thread from '@/components/Sections/Thread';
 import Experience from '@/components/Sections/Experience';
 import About from '@/components/Sections/About';
-import Contact from '@/components/Sections/Contact';
 
 export const metadata: Metadata = {
   title: {
@@ -44,11 +43,10 @@ export default function HomePt() {
       <Layout locale="pt">
         <Hero />
         <Work />
-        <Stack />
+        <Lab />
         <Thread />
         <Experience />
         <About />
-        <Contact />
       </Layout>
     </>
   );

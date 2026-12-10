@@ -32,7 +32,10 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24">
+    <div
+      id="contact"
+      className="mt-20 border-t border-dashed border-gold pt-16"
+    >
       <div className="wrap px-7">
         <div className="contact grid grid-cols-1 gap-14 border-t border-dashed border-gold pt-16 lg:grid-cols-[1fr_1.1fr]">
           <div>
@@ -159,7 +162,7 @@ export default function Contact() {
           </form>
         </div>
       </div>
-    </section>
+    </div>
   );
 }
 

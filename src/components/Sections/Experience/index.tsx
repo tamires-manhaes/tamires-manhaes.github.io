@@ -1,6 +1,7 @@
 'use client';
 
 import { useI18n } from '@/components/providers/i18n-provider';
+import Stack from '@/components/Sections/Stack';
 
 export default function Experience() {
   const { t, locale } = useI18n();
@@ -25,9 +26,9 @@ export default function Experience() {
           </p>
         </div>
         <ol className="exp mt-6 list-none p-0 text-base">
-          {t.experience.items.map((item, idx) => (
+          {t.experience.items.map((item) => (
             <li
-              key={idx}
+              key={item.period}
               className="grid grid-cols-1 gap-2 border-b border-hair py-5 md:grid-cols-[150px_minmax(0,1fr)_minmax(0,1.4fr)] md:gap-x-8"
             >
               <span className="when pt-1 font-mono text-[13px] text-faint">
@@ -48,6 +49,8 @@ export default function Experience() {
             </li>
           ))}
         </ol>
+
+        <Stack />
       </div>
     </section>
   );

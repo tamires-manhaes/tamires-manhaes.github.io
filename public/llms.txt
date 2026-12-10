@@ -1,6 +1,6 @@
 # Tamires Manhães — Software Engineer
 
-> Full stack, frontend-first software engineer (Salvador, Brazil · UTC−3 · remote). 5+ years shipping web products in fintech, healthcare and SaaS. Available for consulting and freelance work: frontend architecture, design systems, performance, and end-to-end full-stack development.
+> Full stack, frontend-first software engineer (Salvador, Brazil · UTC−3 · remote). 5+ years shipping web products in fintech, healthcare and SaaS. Available for consulting and freelance work: frontend architecture, design systems, performance, and end-to-end full-stack development. Runs a consulting practice called "Lab" as a dedicated section on the site.
 
 Primary site: https://www.tamires.dev
 Portuguese version: https://www.tamires.dev/pt
@@ -8,14 +8,26 @@ Portuguese version: https://www.tamires.dev/pt
 ## Skills & Stack
 
 - Languages: TypeScript, JavaScript, Python (learning), SQL
-- Frontend: React, Next.js (App Router), Tailwind CSS, design systems, accessibility (WCAG)
-- Backend: Node.js, Fastify, PostgreSQL, Supabase, CI/CD
-- AI: LLM integration into real product interfaces
-- Practices: frontend architecture, technical leadership, performance, testing
+- Frontend: React 19, Next.js (App Router), Tailwind CSS, Radix UI, shadcn/ui, design systems, accessibility (WCAG)
+- Backend: Node.js, Fastify, PostgreSQL, Supabase, Drizzle/Prisma, CI/CD (GitHub Actions)
+- AI: LLM integration into real product interfaces, SSE streaming, multi-agent orchestration, tool calling / MCP
+- Platform: Turborepo, Docker, Nginx, monorepo setups
+- Practices: frontend architecture, technical leadership, performance, testing (Vitest, Playwright)
+
+## Lab — Consulting Services (https://www.tamires.dev/#lab)
+
+Availability: open for upcoming projects (1–2 active slots). Engagement model: fixed-scope milestones or monthly advisory. Timezone: UTC−3, async-friendly for US & EU. Languages: English (fluent), Portuguese (native).
+
+1. End-to-End Product & SaaS MVP — full-stack architecture, multi-tenant data modeling, auth & RBAC, API, responsive UI, CI/CD, production deploy. 3–6 weeks, fixed scope.
+2. Applied AI & LLM Systems — streaming LLM interfaces (SSE), multi-agent workflows, structured outputs, tool calling / MCP integrations, latency & cost guardrails. 2–5 weeks.
+3. Design Systems & Frontend Architecture — accessible component libraries, design tokens, Storybook, visual regression, state architecture, performance audit. 2–4 weeks.
+4. Architecture Review & Technical Advisory — codebase & architecture audit, RBAC/security review, bottleneck diagnosis, PR reviews, actionable technical roadmap. Diagnostic session or monthly retainer.
+
+Process: 30-min diagnostic call (scope) → async weekly milestones with demos (build) → tested code, docs/ADRs, team handoff.
 
 ## Pages
 
-- [Home / About](https://www.tamires.dev/): profile, work experience, tech stack, contact
+- [Home / About](https://www.tamires.dev/): profile, consulting services (Lab), tech stack, experience, contact
 - [Projects](https://www.tamires.dev/projects): project showcase
 - [AdoPets case study](https://www.tamires.dev/work/adopets): full stack monorepo case (design system + Node backend + frontend)
 - [Blog](https://www.tamires.dev/blog): articles about frontend development, UI/UX and web technologies
@@ -36,7 +48,8 @@ Portuguese version: https://www.tamires.dev/pt
 
 Email: tamiresmanhaes4@gmail.com
 Site form: https://www.tamires.dev/#contact
+Contact section lives inside the About section: https://www.tamires.dev/#about
 
 ## Structured data
 
-- JSON-LD Person/ProfilePage and sitemap: https://www.tamires.dev/sitemap.xml
+- JSON-LD ProfilePage/Person with offers for each Lab service, plus sitemap: https://www.tamires.dev/sitemap.xml

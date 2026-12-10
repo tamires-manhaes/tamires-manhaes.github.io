@@ -14,7 +14,25 @@ export const metadata: Metadata = {
     template: '%s — Tamires Manhães',
   },
   description:
-    'Software engineer taking on consulting and freelance work. Full stack, frontend-first. TypeScript, React, Node and AI.',
+    'Software engineer taking on consulting and freelance work. Full stack, frontend-first. TypeScript, React, Node and AI. On-demand engineering and AI architecture.',
+  keywords: [
+    'Tamires Manhães',
+    'software engineer consultant',
+    'frontend architecture consulting',
+    'design systems consultant',
+    'SaaS MVP development',
+    'multi-tenant SaaS',
+    'RBAC implementation',
+    'LLM integration developer',
+    'AI feature development',
+    'Next.js consultant',
+    'React TypeScript freelance',
+    'engenheira de software freelance',
+    'consultoria de software',
+    'arquitetura de IA',
+    'design system freelancer',
+    'Salvador BR remote',
+  ],
   alternates: {
     canonical: '/',
     languages: {
