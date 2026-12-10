@@ -1,7 +1,4 @@
 import { useEffect, useState } from 'react';
-import emailjs from 'emailjs-com';
-import { envs } from '@/configs/envs';
-import { formatDate } from '@/utils/formatDate';
 
 type ContactForm = {
   name: string;
@@ -14,7 +11,6 @@ export function useContact(
   onSuccess?: () => void,
   onError?: (message: string) => void,
 ) {
-  const today = Date.now();
   const [status, setStatus] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [formData, setFormData] = useState<ContactForm>({
@@ -51,25 +47,19 @@ export function useContact(
     setIsLoading(true);
 
     try {
-      const result = await emailjs.send(
-        envs.emailjs.serviceId || '',
-        envs.emailjs.templateId || '',
-        {
-          name: formData.name,
-          email: formData.email,
-          message: formData.message,
-          date: formatDate(today),
-        },
-        envs.emailjs.publicId || '',
-      );
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+      const result = (await response.json()) as { error?: string };
 
-      if (result.status === 200) {
-        const ok = 'Message sent successfully!';
-        setStatus(ok);
-        setFormData({ name: '', email: '', topic: 'role', message: '' });
+      if (response.ok && !result.error) {
+        setStatus('ok');
+        setFormData({ name: '', email: '', topic: 'consulting', message: '' });
         onSuccess?.();
       } else {
-        const msg = 'Something went wrong. Please try again.';
+        const msg = result.error || 'Something went wrong. Please try again.';
         setStatus(msg);
         onError?.(msg);
       }

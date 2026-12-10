@@ -4,8 +4,7 @@
 
 [build.environment]
   # These NEXT_PUBLIC_ values are intentionally inlined into the client bundle
-  # (EmailJS public key/service/template IDs and the Supabase public URL/anon key),
-  # so exclude them from Netlify's secrets scanning.
-  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_EMAILJS_PUBLIC_ID,NEXT_PUBLIC_EMAILJS_SERVICE_KEY,NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY"
+  # (Supabase public URL/anon key), so exclude them from Netlify's secrets scanning.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY"
   # Widget do assistant (pública — inlined no client, spec §4)
   NEXT_PUBLIC_ASSISTANT_URL = "https://assistant.tamires.dev"

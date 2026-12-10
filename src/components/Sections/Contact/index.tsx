@@ -155,7 +155,7 @@ export default function Contact() {
               </button>
               {status && (
                 <p className="status text-sm text-olive" role="status">
-                  {status}
+                  {status === 'ok' ? t.contact.form.sent : status}
                 </p>
               )}
             </div>
